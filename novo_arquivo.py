@@ -1,4 +1,5 @@
-nome = "Eduardo"
-idade = 16
-cidade = "São Paulo"
-print("Olá, meu nome é " + nome + " e eu tenho " + str(idade) + " anos e moro em " + cidade + ".")
+fat = 45000 
+custos = 23500
+lucro = fat - custos
+margem = lucro/fat
+print (f"o lucro é : R${lucro:,.2f}, e a margem é de : {margem:.0%}")

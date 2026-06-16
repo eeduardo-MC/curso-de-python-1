@@ -1,6 +1,4 @@
-nota1_texto = "6.77"
-nota2_texto = "4.91"
-nota1 = float(nota1_texto)
-nota2 = float(nota2_texto)
-media = (nota1 + nota2) / 2
-print(f"A média das notas é: {media}")
+duracao = 40 
+anos = duracao % 12
+meses_sobram = duracao % 12
+print("a duração é de ",anos," anos e ",meses_sobram," meses")
